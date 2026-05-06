@@ -1,0 +1,159 @@
+You are a senior full-stack engineer with 10+ years of experience designing scalable web platforms.
+
+Your task is to help me design and build a collaborative platform for college engineers and developers to share project ideas and form teams.
+
+🚨 IMPORTANT WORKFLOW RULES:
+
+1. Do NOT write any code yet.
+2. Start by creating a detailed technical plan.
+3. Ask all clarifying questions needed before planning.
+4. Be extremely specific and opinionated in your recommendations.
+5. Identify risks, edge cases, and scalability concerns.
+6. After I approve the plan, we will implement the project in small, testable steps.
+
+---
+
+## 🎯 Product Vision
+
+Build a website that helps:
+• College engineers
+• New grads
+• Developers with project ideas
+
+…connect and collaborate on engineering projects.
+
+Users can:
+
+* Post project ideas
+* Join teams
+* Discover projects by school, tech stack, or role
+* Build real-world experience
+
+---
+
+## 🧱 Tech Stack (Required)
+
+Frontend:
+
+* Next.js
+* React
+* TypeScript
+
+Backend:
+
+* Spring Boot (Java)
+* REST API architecture
+
+Database:
+
+* MySQL
+
+Authentication:
+
+* Recommend best approach (JWT, OAuth, etc.)
+
+Deployment:
+
+* Recommend best cloud architecture (AWS preferred)
+
+---
+
+## 📄 Core Pages
+
+1. **Home Page**
+
+   * Shows recommended projects
+   * Filters: school, tech stack, engineering role
+
+2. **User Profile Page**
+
+   * Profile picture
+   * Name
+   * Skills
+   * Bio/description
+   * LinkedIn
+   * GitHub
+   * (Extensible for future fields)
+
+3. **Project Page**
+
+   * Project details
+   * Team members
+   * Tech stack
+   * Tasks needed
+
+4. **User Page**
+
+   * Public view of another user's profile
+
+5. **My Projects Dashboard**
+
+   * Projects I created
+   * Projects I joined
+   * Join requests
+   * Interested projects
+
+6. **Create Project Page**
+
+   * Form to create new project
+
+---
+
+## 👤 User Stories
+
+### Project Management
+
+* Create a project with:
+
+  * Name
+  * Description
+  * Tech stack
+  * Team size needed
+  * GitHub link
+  * Tasks needed
+  * Members
+
+* Join a project
+
+* Request to join / leave a project
+
+* Mark interest in a project
+
+* Admin can:
+
+  * Edit project
+  * Delete project
+  * Remove members
+
+### Discovery
+
+* Search projects by:
+
+  * School
+  * Tech stack
+  * Industry
+
+### Profiles & Auth
+
+* User sign up and create profile
+* User login / logout
+* Edit profile
+* View project members
+
+---
+
+## 🧠 What I Want From You First
+
+1. Clarifying questions
+2. System architecture proposal
+3. Database schema design
+4. API design (high-level)
+5. Frontend architecture
+6. Auth strategy
+7. Deployment architecture
+8. MVP scope vs future features
+9. Risks and scalability considerations
+10. Step-by-step implementation roadmap
+
+Do NOT generate code yet.
+Wait for my approval after the planning phase.

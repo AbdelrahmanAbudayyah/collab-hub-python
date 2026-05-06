@@ -1,0 +1,37 @@
+# Web framework
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+
+# Database (async runtime)
+sqlalchemy==2.0.40
+aiomysql==0.2.0
+cryptography==44.0.2
+
+# Database (sync — Alembic migrations only)
+pymysql==1.1.1
+
+# Migrations
+alembic==1.15.2
+
+# Auth & security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Settings
+pydantic-settings==2.9.1
+
+# File uploads
+python-multipart==0.0.20
+
+# Rate limiting
+slowapi==0.1.9
+
+# HTTP (needed by slowapi)
+httpx==0.28.1
+
+# Testing
+pytest>=8.0
+pytest-asyncio>=0.24
+aiosqlite>=0.20
+email-validator>=2.0
+bcrypt<4.0.0
